@@ -60,7 +60,7 @@ end
 ---@param opt string
 local function toggle_diffopt(opt)
 	if vim.o.diffopt:find(opt) then
-		vim.opt.diffopt:remove(opt)
+		vim.o.diffopt = vim.o.diffopt:gsub("," .. opt, "")
 	else
 		vim.opt.diffopt:append(opt)
 	end
