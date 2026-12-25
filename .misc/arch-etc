@@ -1,0 +1,7 @@
+# /etc/environment
+
+CUDA_DISABLE_PERF_BOOST=1
+
+# /etc/modprobe.d/nvidia.conf
+
+options nvidia_modeset disable_vrr_memclk_switch=1
